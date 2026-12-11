@@ -1,0 +1,40 @@
+body {
+    font-family: arial, sans-serif;
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    color:navy;
+}
+
+h2 {
+    color: teal;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 6px 10px;
+}
+
+th {
+    background-color: lightgrey;
+}
+
+@media print {
+    body {
+        font-size: 11pt;
+        max-width: none;
+        padding: 0;
+    }
+    a {
+        color: black;
+        text-decoration: none;
+    }
+}
+
